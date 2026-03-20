@@ -1,12 +1,17 @@
 {
-  "name": "vite_react_shadcn_ts",
+  "name": "misad-website",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "build:dev": "vite build --mode development",
+    "start": "node server.js",
+    "deploy": "npm run build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
@@ -59,6 +64,7 @@
     "tailwind-merge": "^2.6.0",
     "tailwindcss-animate": "^1.0.7",
     "vaul": "^0.9.9",
+    "express": "^5.1.0",
     "zod": "^3.25.76"
   },
   "devDependencies": {
